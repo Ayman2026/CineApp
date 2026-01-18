@@ -37,7 +37,7 @@ const AboutUs = () => (
             className="rounded-full w-32 h-32 object-cover border-4 border-blue-400"
           />
           <p className="text-gray-300 text-base mt-2 sm:mt-0">
-            <strong>CineApp</strong> was created by <strong>Rohit Jaliminchi</strong>, a passionate developer dedicated to making movie discovery and sharing simple and enjoyable for everyone. I believe every film lover deserves an easy and beautiful way to explore, organize, and share their favorite movies, and CineApp is my way of bringing that vision to life.
+            <strong>CineApp</strong> was created by <strong>Aymman Hashmi</strong>, a passionate developer dedicated to making movie discovery and sharing simple and enjoyable for everyone. I believe every film lover deserves an easy and beautiful way to explore, organize, and share their favorite movies, and CineApp is my way of bringing that vision to life.
           </p>
         </div>
       </section>
